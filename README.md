@@ -9,15 +9,15 @@
 
 [![Better Stack Badge](https://uptime.betterstack.com/status-badges/v1/monitor/1kght.svg)](https://dowtyblog.rf.gd/)
 
-![touchinglie's GitHub stats](https://github-readme-stats.vercel.app/api?username=touchinglie&show_icons=true&theme=tokyonight)
+![touchinglie's GitHub stats](https://github-stats-extended.vercel.app/api?username=touchinglie&show_icons=true&theme=tokyonight)
 
 # My own project:
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=touchinglie&repo=FastestStreamDet)](https://github.com/touchinglie/FastestStreamDet)
+[![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=touchinglie&repo=FastestStreamDet)](https://github.com/touchinglie/FastestStreamDet)
 
 [![Python package](https://github.com/touchinglie/FastestStreamDet/actions/workflows/python-package.yml/badge.svg?branch=main)](https://github.com/touchinglie/FastestStreamDet/actions/workflows/python-package.yml)
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=touchinglie&repo=SnakeGame)](https://github.com/touchinglie/SnakeGame)
+[![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=touchinglie&repo=SnakeGame)](https://github.com/touchinglie/SnakeGame)
 
 <!--
 **touchinglie/touchinglie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
