@@ -13,11 +13,10 @@
 
 # My own project:
 
-[![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=touchinglie&repo=FastestStreamDet)](https://github.com/touchinglie/FastestStreamDet)
+[![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=touchinglie&repo=FastestStreamDet)](https://github.com/touchinglie/FastestStreamDet)  [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=touchinglie&repo=SiteRun)](https://github.com/touchinglie/SiteRun)
+
 
 [![Python package](https://github.com/touchinglie/FastestStreamDet/actions/workflows/python-package.yml/badge.svg?branch=main)](https://github.com/touchinglie/FastestStreamDet/actions/workflows/python-package.yml)
-
-[![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=touchinglie&repo=SiteRun)](https://github.com/touchinglie/SiteRun)
 
 # My Contributed project
 
