@@ -21,9 +21,7 @@
 
 # My Contributed project
 
-[![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=Cutotopo&repo=csnake)](https://github.com/Cutotopo/csnake)
-
-[![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=typecho-fans&repo=plugins)](https://github.com/typecho-fans/plugins)
+[![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=Cutotopo&repo=csnake)](https://github.com/Cutotopo/csnake)  [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=typecho-fans&repo=plugins)](https://github.com/typecho-fans/plugins)
 
 [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=ultralytics&repo=yolov5)](https://github.com/ultralytics/yolov5)
 <!--
