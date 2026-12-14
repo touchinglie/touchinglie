@@ -14,9 +14,9 @@
 # My own project:
 
 [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=touchinglie&repo=FastestStreamDet)](https://github.com/touchinglie/FastestStreamDet)  [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=touchinglie&repo=SiteRun)](https://github.com/touchinglie/SiteRun)
+[![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=touchinglie&repo=marchqueue)](https://github.com/touchinglie/marchqueue)
 
-
-[![Python package](https://github.com/touchinglie/FastestStreamDet/actions/workflows/python-package.yml/badge.svg?branch=main)](https://github.com/touchinglie/FastestStreamDet/actions/workflows/python-package.yml)
+[![Publish to PyPI](https://github.com/touchinglie/marchqueue/actions/workflows/release.yml/badge.svg)](https://github.com/touchinglie/marchqueue/actions/workflows/release.yml)
 
 # My Contributed project
 
